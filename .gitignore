@@ -1,0 +1,4 @@
+go-timer
+*.exe
+*.log
+.DS_Store
